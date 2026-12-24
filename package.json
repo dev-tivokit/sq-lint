@@ -1,0 +1,27 @@
+{
+  "name": "sq-lint",
+  "version": "1.0.0",
+  "description": "Lint vendor security questionnaire answers for vague claims, missing evidence, and unqualified certification claims before you send them.",
+  "type": "module",
+  "bin": {
+    "sq-lint": "./sq-lint.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "security-questionnaire",
+    "vendor-security-review",
+    "soc2",
+    "iso27001",
+    "compliance",
+    "linter"
+  ],
+  "license": "MIT",
+  "files": [
+    "sq-lint.mjs",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ]
+}
