@@ -1,0 +1,9 @@
+id,question,answer
+Q1,Do you encrypt customer data at rest?,Yes. We encrypt data.
+Q2,Do you enforce MFA for administrative access to production?,Yes.
+Q3,Describe your incident response process.,We take security seriously and follow industry best practices for incident response.
+Q4,Are you SOC 2 certified?,Yes we are SOC 2 compliant.
+Q5,How often do you review user access?,Regularly.
+Q6,Do you use subprocessors?,N/A
+Q7,Describe your backup and disaster recovery approach.,Backups are taken regularly and stored securely. We have a robust security program covering backup integrity and restoration testing across production systems and supporting infrastructure with strong controls.
+Q8,What is your data retention policy?,We retain data as needed and delete it when appropriate.
