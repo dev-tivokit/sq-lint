@@ -1,6 +1,6 @@
 {
   "name": "sq-lint",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Lint vendor security questionnaire answers for vague claims, missing evidence, and unqualified certification claims before you send them.",
   "type": "module",
   "bin": {
