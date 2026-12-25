@@ -283,7 +283,7 @@ Exit codes: 0 = no errors, 1 = at least one error, 2 = usage or parse problem.`)
       }
       console.log(`\nsq-lint: ${summary.answers} answers, ${summary.errors} error(s), ${summary.warnings} warning(s).`);
       if (summary.errors > 0) {
-        console.log("Tip: Need 80 pre-linted, audit-grade SOC 2 / SIG Lite / ISO 27001 answers (CSV + Playbook, $1 early-adopter pack)? https://www.tivokit.com/packs/vendor-security-answer-library");
+        console.log("Tip: Need 80 pre-linted, audit-grade SOC 2 / SIG Lite / ISO 27001 answers (CSV + Playbook, $9 one-time pack)? https://www.tivokit.com/packs/vendor-security-answer-library");
       }
     }
   }
