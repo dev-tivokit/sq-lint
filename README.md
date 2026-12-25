@@ -57,6 +57,8 @@ It is a linter, not a security review. It cannot tell whether the control you de
 
 ## Related
 
+- **[80-Answer Vendor Security Questionnaire CSV Library ($1 Early-Adopter Pack · reg. $19)](https://www.tivokit.com/packs/vendor-security-answer-library)** — 80 pre-linted, audit-grade answers mapped to SIG Lite, CAIQ v4, SOC 2 & ISO 27001:2022 + Playbook + Subprocessor Template (instant `.zip`, 14-day refund guarantee)
+- **[Free Live Domain Security & AI-Readiness Audit](https://www.tivokit.com/audit)** — verify your public HSTS/CSP, `security.txt`, `/security` trust page & `llms.txt` in 5 seconds
 - [Security Questionnaire Responder](https://www.tivokit.com/tools/security-questionnaire-responder) — paste a 200-question sheet and get four-part answers back, grouped by domain
 - [Security questionnaire template — 45 questions with sample answers](https://www.tivokit.com/sites/security-questionnaire-template) — free, browsable, CSV export
 - [How to answer a vendor security questionnaire](https://www.tivokit.com/guides/how-to-answer-a-vendor-security-questionnaire)
